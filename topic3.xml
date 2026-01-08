@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<concept id="C01">
+  <title>Terminology Consistency</title>
+  <shortdesc>Use approved terms consistently.</shortdesc>
+  <conbody>
+    <p ref="snippets/glossary_link.xml"/>
+    <p ref="snippets/contact_sme.xml"/>
+    <p ref="snippets/safety_block.xml"/>
+  </conbody>
+</concept>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<task id="TASK_ID">
+  <title>Task Title</title>
+  <shortdesc>What the reader will achieve.</shortdesc>
+
+  <prereq ref="snippets/prereq_basic.xml"/>
+
+  <steps>
+    <step><cmd>Step 1</cmd><info>Validation point</info></step>
+    <step><cmd>Step 2</cmd><info>Expected output</info></step>
+  </steps>
+
+  <warning ref="snippets/warning_standard.xml"/>
+
+  <result>
+    <p>Expected result / evidence.</p>
+  </result>
+</task>

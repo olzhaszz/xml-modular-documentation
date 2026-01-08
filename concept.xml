@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<concept id="CONCEPT_ID">
+  <title>Concept Title</title>
+  <shortdesc>Short overview of the concept.</shortdesc>
+  <conbody>
+    <p>Explain what it is and why it matters.</p>
+    <p>Define key terms and constraints.</p>
+  </conbody>
+</concept>

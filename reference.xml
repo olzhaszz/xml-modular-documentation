@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reference id="REF_ID">
+  <title>Reference Title</title>
+  <refbody>
+    <section>
+      <title>Parameters</title>
+      <table ref="snippets/params_table.xml"/>
+    </section>
+  </refbody>
+</reference>

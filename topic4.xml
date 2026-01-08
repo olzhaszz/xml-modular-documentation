@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<task id="T02">
+  <title>Capture Screenshots</title>
+  <shortdesc>Capture evidence consistently.</shortdesc>
+  <prereq ref="snippets/prereq_basic.xml"/>
+  <steps>
+    <step><cmd>Capture screenshot</cmd><info>Use standard resolution and caption.</info></step>
+  </steps>
+  <note ref="snippets/note_screenshots.xml"/>
+  <result><p ref="snippets/evidence_block.xml"/></result>
+</task>

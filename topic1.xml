@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<task id="T01">
+  <title>Bring-up: Verify Services</title>
+  <shortdesc>Confirm required services are running.</shortdesc>
+  <prereq ref="snippets/prereq_basic.xml"/>
+  <steps>
+    <step><cmd>Check service list</cmd><info>All required services show RUNNING.</info></step>
+    <step><cmd>Validate version label</cmd><info><p ref="snippets/version_label.xml"/></info></step>
+  </steps>
+  <note ref="snippets/note_logging.xml"/>
+  <warning ref="snippets/warning_standard.xml"/>
+  <result><p ref="snippets/evidence_block.xml"/></result>
+</task>

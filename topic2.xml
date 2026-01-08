@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<reference id="R01">
+  <title>Configuration Reference</title>
+  <refbody>
+    <section><title>Parameters</title><table ref="snippets/params_table.xml"/></section>
+    <section><title>Quality</title><p ref="snippets/style_rules.xml"/></section>
+    <section><title>Quality</title><p ref="snippets/checklist_link.xml"/></section>
+  </refbody>
+</reference>
