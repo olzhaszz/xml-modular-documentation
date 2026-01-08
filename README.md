@@ -4,8 +4,8 @@ A demo project showing a **structured authoring** approach (DITA-like mindset) u
 Includes scripts to estimate **content reuse** and to compute a demo **update-time reduction** from sample logs.
 
 > The included datasets are **demo data** designed to show:
-> - **20–35%** content reuse (portfolio estimate)
-> - **30–60%** faster updates for repeated sections
+> - **27%** content reuse (portfolio estimate)
+> - **43%** faster updates for repeated sections
 
 ## Structure
 - `xml/templates/` — concept / task / reference templates
